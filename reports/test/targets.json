@@ -1,0 +1,38 @@
+{
+  "page_recall_at_5": {
+    "target": 0.85,
+    "results": {
+      "page_bm25": {
+        "value": 0.3635265700483092,
+        "reached": false
+      },
+      "e5": {
+        "value": 0.27898550724637683,
+        "reached": false
+      },
+      "bge_m3": {
+        "value": 0.391304347826087,
+        "reached": false
+      }
+    },
+    "markdown_bm25": "not measurable: no verified page alignment"
+  },
+  "rag_latency_p95_seconds": {
+    "target_max": 15,
+    "results": {
+      "bm25": {
+        "value": 9.18468455999828,
+        "reached": true
+      },
+      "bge_m3": {
+        "value": 8.266267095001785,
+        "reached": true
+      }
+    }
+  },
+  "supported_citations_90_percent": "not assessed: expert review required",
+  "answer_correctness_vs_manual": "not assessed: expert and manual baseline required",
+  "numeric_accuracy_vs_manual": "not assessed: expert and manual baseline required",
+  "task_success_vs_manual": "not assessed: expert and manual baseline required",
+  "median_task_time_30_percent_improvement": "not assessed: user study and manual baseline required"
+}
