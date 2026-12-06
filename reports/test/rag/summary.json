@@ -1,0 +1,63 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+  "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+  "quantization": "Q4_K_M",
+  "model_sha256": {
+    "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+    "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+  },
+  "context_tokens": 4096,
+  "output_tokens": 384,
+  "top_k": 5,
+  "temperature": 0,
+  "seed": 42,
+  "system_prompt_sha256": "331f8479b4094a60f79e45720199dcff090e2d3d5bbd5442f4001720f8a7567d",
+  "pipeline_sha256": "856d80b98842b2875202b7c5d713227124e6e2b8188ec5e278a5a56aed271223",
+  "bm25": {
+    "k1": 2.0,
+    "b": 0.25
+  },
+  "bge_m3_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "llama_cpp_version": "0.3.4",
+  "retrieval_corpus_sha256": "4bd2265406defac857a7986ddf7b7fe55b8567c6e3fa8cec59d24ca6c581743d",
+  "split": "test",
+  "queries_sha256": "b75f94f00eed08687812e20a5ad010d89f31346605b3aa4a611d9ddafaf75a69",
+  "labels_sha256": "ac89c02fed0df8da683551fc0b4e5fc9e4b7995ef10212ebbe24512fa5959bbf",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "gpu_free_before_bytes": 11794382848,
+  "gpu_total_bytes": 12884377600,
+  "torch": "2.6.0+cu126",
+  "metrics": [
+    {
+      "retriever": "bm25",
+      "questions": 138,
+      "refusal_rate": 0.5579710144927537,
+      "answer_token_f1_proxy": 0.185565100219803,
+      "answer_exact_match_proxy": 0.007246376811594203,
+      "numeric_questions": 121,
+      "numeric_all_gold_values_present_proxy": 0.1487603305785124,
+      "numeric_exact_set_match_proxy": 0.0743801652892562,
+      "citation_reference_validity": 1.0,
+      "citation_gold_overlap_proxy": 0.2536231884057971,
+      "validation_failure_rate": 0.007246376811594203,
+      "latency_p50_seconds": 3.287316699997973,
+      "latency_p95_seconds": 9.18468455999828
+    },
+    {
+      "retriever": "bge_m3",
+      "questions": 138,
+      "refusal_rate": 0.3695652173913043,
+      "answer_token_f1_proxy": 0.2427886307561578,
+      "answer_exact_match_proxy": 0.057971014492753624,
+      "numeric_questions": 121,
+      "numeric_all_gold_values_present_proxy": 0.21487603305785125,
+      "numeric_exact_set_match_proxy": 0.11570247933884298,
+      "citation_reference_validity": 1.0,
+      "citation_gold_overlap_proxy": 0.2898550724637681,
+      "validation_failure_rate": 0.043478260869565216,
+      "latency_p50_seconds": 3.300075150000339,
+      "latency_p95_seconds": 8.266267095001785
+    }
+  ],
+  "expert_assessment": "not performed"
+}

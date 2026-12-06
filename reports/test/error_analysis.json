@@ -1,0 +1,59 @@
+{
+  "question_count": 138,
+  "missing_gold_pages_in_corpus": [],
+  "retrieval": {
+    "markdown_bm25": {
+      "document_misses_at_5": 51
+    },
+    "page_bm25": {
+      "document_misses_at_5": 41,
+      "questions_missing_any_gold_page_at_5": 101,
+      "questions_missing_all_gold_pages_at_5": 71,
+      "native_evidence_questions": 110,
+      "native_evidence_all_evidence_miss_at_5": 80,
+      "ocr_evidence_questions": 28,
+      "ocr_evidence_all_evidence_miss_at_5": 21
+    },
+    "e5": {
+      "document_misses_at_5": 17,
+      "questions_missing_any_gold_page_at_5": 113,
+      "questions_missing_all_gold_pages_at_5": 81,
+      "native_evidence_questions": 110,
+      "native_evidence_all_evidence_miss_at_5": 88,
+      "ocr_evidence_questions": 28,
+      "ocr_evidence_all_evidence_miss_at_5": 25
+    },
+    "bge_m3": {
+      "document_misses_at_5": 7,
+      "questions_missing_any_gold_page_at_5": 98,
+      "questions_missing_all_gold_pages_at_5": 64,
+      "native_evidence_questions": 110,
+      "native_evidence_all_evidence_miss_at_5": 75,
+      "ocr_evidence_questions": 28,
+      "ocr_evidence_all_evidence_miss_at_5": 23
+    }
+  },
+  "rag": {
+    "bm25": {
+      "answers": 61,
+      "refusals": 77,
+      "validation_failures": 1,
+      "answer_without_gold_page_citation": 26,
+      "no_gold_page_in_context": 81
+    },
+    "bge_m3": {
+      "answers": 87,
+      "refusals": 51,
+      "validation_failures": 6,
+      "answer_without_gold_page_citation": 47,
+      "no_gold_page_in_context": 72
+    }
+  },
+  "limitations": [
+    "Gold citation overlap and numeric matching are proxies, not expert correctness.",
+    "The 90% supported-citation hypothesis needs expert review.",
+    "The 30% task-time hypothesis needs a manual baseline and user study."
+  ],
+  "retrieval_summary_sha256": "e6ecc576275a20f4348d016f9e56b4f8e12ac85f85862ddc4b3e38312f4bcd91",
+  "rag_summary_sha256": "dd939ce0b68e013e4bd2752a5bca948e945255e78103f1c0852eefff7ec0c7c6"
+}

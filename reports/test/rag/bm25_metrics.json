@@ -1,0 +1,15 @@
+{
+  "retriever": "bm25",
+  "questions": 138,
+  "refusal_rate": 0.5579710144927537,
+  "answer_token_f1_proxy": 0.185565100219803,
+  "answer_exact_match_proxy": 0.007246376811594203,
+  "numeric_questions": 121,
+  "numeric_all_gold_values_present_proxy": 0.1487603305785124,
+  "numeric_exact_set_match_proxy": 0.0743801652892562,
+  "citation_reference_validity": 1.0,
+  "citation_gold_overlap_proxy": 0.2536231884057971,
+  "validation_failure_rate": 0.007246376811594203,
+  "latency_p50_seconds": 3.287316699997973,
+  "latency_p95_seconds": 9.18468455999828
+}
