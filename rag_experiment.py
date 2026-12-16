@@ -79,7 +79,7 @@ def load_corpus():
 
 
 class Retriever:
-    def __init__(self, chunks, digest, kind):
+    def __init__(self, chunks, digest, kind, device=None, cache_dir=None):
         self.chunks, self.kind = chunks, kind
         if kind == "bm25":
             self.index = BM25Okapi(
@@ -97,7 +97,7 @@ class Retriever:
             filename, expected = WEIGHTS[key]
             if sha256(Path(source) / filename) != expected:
                 raise ValueError("BGE weights checksum mismatch")
-        self.device = "cuda" if torch.cuda.is_available() else "cpu"
+        self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
         self.tokenizer = AutoTokenizer.from_pretrained(
             source, revision=REVISIONS[key], use_fast=True
         )
@@ -110,7 +110,10 @@ class Retriever:
             f"{digest}|{MODELS[key]}|{REVISIONS[key]}|"
             f"{torch.__version__}|{transformers.__version__}|v1"
         )
-        cache_path = CACHE / f"{hashlib.sha256(key_text.encode()).hexdigest()}.npy"
+        cache_path = (
+            Path(cache_dir or CACHE)
+            / f"{hashlib.sha256(key_text.encode()).hexdigest()}.npy"
+        )
         if not cache_path.exists():
             raise FileNotFoundError(
                 "BGE corpus embeddings absent; run page_retrieval.py first"

@@ -42,3 +42,14 @@ reports/**/best_per_query.jsonl
 # OS
 .DS_Store
 Thumbs.db
+
+# Local model weights and embedding caches
+models/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+.huggingface/
