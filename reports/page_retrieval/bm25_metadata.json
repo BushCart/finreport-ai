@@ -1,0 +1,12 @@
+{
+  "source_chunks_sha256": "b9f9bcc6052d78cbe819baf15ea3f0310812c06ee452047f1db90a1739ae991c",
+  "validation_queries_sha256": "c28616dc7879dd869ce1203160780e0350c48fc1435366c48403facb23c1a601",
+  "validation_labels_sha256": "4b1e48a84467de793dbab93a7ba194c2ab3a6b973c1af9c0dba0afbac92398f5",
+  "common_chunks_sha256": "4bd2265406defac857a7986ddf7b7fe55b8567c6e3fa8cec59d24ca6c581743d",
+  "source_chunks": 7682,
+  "common_chunks": 8704,
+  "validation_questions": 46,
+  "e5_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "e5_max_chunk_tokens": 484,
+  "e5_truncated_chunks": 0
+}

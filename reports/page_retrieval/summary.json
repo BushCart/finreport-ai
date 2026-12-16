@@ -1,0 +1,56 @@
+{
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 3060",
+  "torch": "2.6.0+cu126",
+  "transformers": "4.51.3",
+  "python": "3.12.10",
+  "source_chunks_sha256": "b9f9bcc6052d78cbe819baf15ea3f0310812c06ee452047f1db90a1739ae991c",
+  "validation_queries_sha256": "c28616dc7879dd869ce1203160780e0350c48fc1435366c48403facb23c1a601",
+  "validation_labels_sha256": "4b1e48a84467de793dbab93a7ba194c2ab3a6b973c1af9c0dba0afbac92398f5",
+  "common_chunks_sha256": "4bd2265406defac857a7986ddf7b7fe55b8567c6e3fa8cec59d24ca6c581743d",
+  "source_chunks": 7682,
+  "common_chunks": 8704,
+  "e5_max_chunk_tokens": 484,
+  "e5_truncated_chunks": 0,
+  "model_token_lengths": {
+    "e5": {
+      "maximum": 484,
+      "limit": 512,
+      "truncated": 0
+    },
+    "bge_m3": {
+      "maximum": 483,
+      "limit": 8192,
+      "truncated": 0
+    }
+  },
+  "model_revisions": {
+    "e5": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "bge_m3": "5617a9f61b028005a4858fdac845db406aefb181"
+  },
+  "validation_questions": 46,
+  "winner": {
+    "model": "bm25",
+    "config": "k1=2.0,b=0.25",
+    "index_seconds": 0.25804600000083155,
+    "gpu_peak_mb": 0.0,
+    "doc_recall@5": 0.8478260869565217,
+    "doc_all_evidence@5": 0.8478260869565217,
+    "doc_recall@10": 0.9782608695652174,
+    "doc_all_evidence@10": 0.9782608695652174,
+    "doc_recall@20": 0.9782608695652174,
+    "doc_all_evidence@20": 0.9782608695652174,
+    "doc_mrr": 0.6003240615716986,
+    "doc_ndcg@5": 0.6479384322506986,
+    "page_recall@5": 0.4601449275362319,
+    "page_all_evidence@5": 0.34782608695652173,
+    "page_recall@10": 0.5978260869565217,
+    "page_all_evidence@10": 0.5,
+    "page_recall@20": 0.6702898550724637,
+    "page_all_evidence@20": 0.5869565217391305,
+    "page_mrr": 0.41700892499235914,
+    "page_ndcg@5": 0.357734189776188,
+    "search_p50_ms": 38.241449999077304,
+    "search_p95_ms": 63.23135000002367
+  }
+}

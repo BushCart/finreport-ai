@@ -34,6 +34,10 @@ data/processed/
 
 # Logs
 *.log
+reports/**/*_answers.jsonl
+reports/**/*_expert_review.csv
+reports/**/*_per_question.jsonl
+reports/**/best_per_query.jsonl
 
 # OS
 .DS_Store

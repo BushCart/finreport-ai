@@ -1,0 +1,30 @@
+{
+  "dataset_commit": "bcfe01f95492357e2f43cfe7b5d431d7a533de42",
+  "processed_manifest_sha256": "9b8b3e39a576fa0d37023a3a3c1b048f38a5dd03afacf6447d4550f506cda94d",
+  "documents_sha256": "406a96bd746c4abca6ba7f8bd26c592855215e57646960da077ab057edf0d0e6",
+  "validation_queries_sha256": "c28616dc7879dd869ce1203160780e0350c48fc1435366c48403facb23c1a601",
+  "validation_labels_sha256": "4b1e48a84467de793dbab93a7ba194c2ab3a6b973c1af9c0dba0afbac92398f5",
+  "python": "3.12.10",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "rank_bm25": "0.2.2",
+  "selection": "max recall@5, then max MRR, then smaller chunk_size, k1, b",
+  "validation_questions": 46,
+  "winner": {
+    "chunk_size": 512,
+    "k1": 1.5,
+    "b": 0.25,
+    "chunks": 2902,
+    "oversized_chunks": 2,
+    "index_seconds": 3.0196713999994245,
+    "search_p50_ms": 16.685049999068724,
+    "search_p95_ms": 26.9236499998442,
+    "recall@5": 0.9347826086956522,
+    "all_evidence@5": 0.9347826086956522,
+    "recall@10": 0.9782608695652174,
+    "all_evidence@10": 0.9782608695652174,
+    "recall@20": 0.9782608695652174,
+    "all_evidence@20": 0.9782608695652174,
+    "mrr": 0.6196304797911604,
+    "ndcg@5": 0.6934511269280362
+  }
+}
